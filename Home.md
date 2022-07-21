@@ -1,4 +1,4 @@
-# Project Structure Overview
+## Project Structure Overview
 The project structure tree is shown below. This structure is designed in a way to easily develop ML projects. Feedback / PRs are always welcome about the structure.
 
 ```
@@ -9,6 +9,7 @@ The project structure tree is shown below. This structure is designed in a way t
 |   |── label-distributions           # .png image plots portraying label distribution with and without outliers
 |   |── numeric-correlations          # .png image plots showing numeric correlations and observations
 |   |── categorical-correlations      # .png image plots showing categorical features and their correlations
+|   |── predictions                   # .png image plots showing predicted data vs actual labels
 |
 ├── data                
 │   ├── external                      # third party data
@@ -24,9 +25,12 @@ The project structure tree is shown below. This structure is designed in a way t
 |
 ├── notebooks                         # Store prototype or exploration related .ipynb notebooks
 |
-├── reports                           # Store textual or visualisation content, i.e. pdf, latex, .doc, .txt 
-|
 ├── src                               # folder containing project source code
+|   |── data                          # folder containing scripts to generate data
+|   |── features                      # folder containing scripts to transform data for modelling.
+|   |── model                         # folder containing scripts to train and predict machine learning models as well as saving them.
+|
+|── utilities                         # folder containing a settings.py file for directory configurations.
 |
 └── tests                             # Unit tests
 ```
